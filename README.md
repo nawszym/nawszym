@@ -29,7 +29,7 @@
       </a>
     </td>
     <td valign="top">
-      <strong>🖥️ Rusty Turing Screen</strong> — <em>Design at 1:1. Push the exact pixels.</em><br>
+      <strong>🖥️ Rusty Turing Screen</strong> — <em>Edit the canvas. See the PC stats.</em><br>
       <sub>Native Windows 11 layout editor and tray runtime for the 3.5&quot; Turing Smart Screen. Live sensors and Twitch/Kick widgets.</sub><br>
       <sub><code>Rust</code> <code>C#</code> <code>WinUI 3</code> <code>USB / serial</code> · <a href="https://github.com/nawszym/rusty-turing-screen">Explore →</a></sub>
     </td>
