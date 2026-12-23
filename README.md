@@ -75,3 +75,8 @@
   <img src="https://github-readme-stats.vercel.app/api?username=nawszym&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7" alt="nawszym's GitHub stats" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawszym&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" alt="Top languages" height="150" />
 </div>
+
+<div align="center">
+  <br>
+  <a href="https://github.com/nawszym?tab=repositories"><strong>View all repositories →</strong></a>
+</div>
