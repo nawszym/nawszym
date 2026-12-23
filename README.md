@@ -1,7 +1,14 @@
 ﻿<div align="center">
-
-## Hey, I'm Szymon 👋
-
+  <table>
+    <tr>
+      <td valign="middle">
+        <img src="assets/szpajder.gif" alt="szpajder" width="96" />
+      </td>
+      <td valign="middle">
+        <h2>Hey, I'm Szymon 👋</h2>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
