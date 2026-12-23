@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="https://github.com/nawszym.png" width="112" alt="nawszym avatar" />
 
@@ -43,7 +43,7 @@ Rust · C# / WinUI 3 · Kotlin · Android · Firefox
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/nawszym/geckoasapp">
-          <img src="assets/geckoasapp.png" alt="GeckoAsApp icon" width="112" />
+          <img src="assets/geckoasapp-logo.png" alt="GeckoAsApp icon" width="112" />
         </a>
       </p>
       <h3>🦎 GeckoAsApp</h3>
